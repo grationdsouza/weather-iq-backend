@@ -1,0 +1,12 @@
+{
+  "name": "weather-iq-ai",
+  "version": "1.0.0",
+  "description": "Weather IQ AI Travel Assistant backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
